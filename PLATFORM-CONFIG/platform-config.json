@@ -2,7 +2,12 @@
   "languages": [
     "en",
     "ru",
-    "es"
+    "es",
+    "fr",
+    "pt",
+    "tr",
+    "de",
+    "it"
   ],
   "defaultLanguage": "en"
 }
